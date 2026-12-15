@@ -1,0 +1,2 @@
+import*as f from'fs'
+for(let g of f.readdirSync('/input'))f.writeFileSync('/output/'+g.slice(0,-2)+'out',(''+f.readFileSync('/input/'+g)).trim().split(/\r?\n/).slice(1).map(s=>s.replace(/(.)\1*/g,m=>m.length+m[0])).join('\n'))
